@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ürünlerimiz - Takı Dünyası</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcefe9;
+            text-align: center;
+        }
+
+        header {
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            font-size: 18px;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+
+        .urun-listesi {
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+
+        .urun-karti {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 250px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .urun-karti img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .fiyat {
+            color: #d4af37;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .satin-al {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+            border-radius: 4px;
+        }
+
+        .satin-al:hover {
+            background-color: #555;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+
+        @media screen and (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+                border-bottom: 1px solid #eee;
+            }
+
+            .urun-karti {
+                width: 100%;
+            }
+
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1><svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#75FBFD">
+                <path
+                    d="M480-120 80-600l120-240h560l120 240-400 480ZM373.67-633.33h212.66l-70-140h-72.66l-70 140Zm73 369.66v-303h-252l252 303Zm66.66 0 252-303h-252v303Zm147.34-369.66h126l-70-140h-126l70 140Zm-487.34 0h126l70-140h-126l-70 140Z" />
+            </svg> Takı Dünyası</h1>
+        <nav>
+            <a href="sayfa1.html">Anasayfa</a>
+            <a href="sayfa2.html">Ürünler</a>
+            <a href="sayfa3.html">Sipariş</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Yeni Sezon Koleksiyonu</h2>
+
+        <div class="urun-listesi">
+
+            <div class="urun-karti">
+                <img src="https://www.adakuyumculuk.com.tr/images/urunler/Cift-Yuzuk-Kolye--resim-25.jpg" alt="Kolye">
+                <h3>Altın Kaplama Kolye</h3>
+                <p class="fiyat">450 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQqcY76P2_Z8pXp4TNCsvOFovQhkTQgQtUMA9J9c9ZMTtGGnEK3CAQkrr9yNnwge37OvzNNYzAEvqV0cdQVf4X4bsXl1mvPRmAJ1VeOtcVV9qExixY"
+                    alt="Yüzük">
+                <h3>Pırlanta Görünümlü Yüzük</h3>
+                <p class="fiyat">320 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=400&q=80"
+                    alt="Küpe">
+                <h3>Gümüş Halka Küpe</h3>
+                <p class="fiyat">180 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=400&q=80"
+                    alt="Bileklik">
+                <h3>Zincir Bileklik</h3>
+                <p class="fiyat">250 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://hamikuyumculuk.com/cdn/shop/files/GRAYBACKGROUND_4_210bdc20-ebfc-43dd-a3d2-836f018646a1.jpg?v=1745266344&width=800"
+                    alt="Minimal Yüzük Seti">
+                <h3>Minimalist Yüzük Seti</h3>
+                <p class="fiyat">410 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRzDBMxPwBANXU4BEUHm_4f0nVTZoxmXBjCXan1unYYqS72PaW8tSLQoqb9s2wjdgnSkuXTxj96lf_-7wrxVBBVWvd4ka3dOBX4bhyNNjREKnqz1m4"
+                    alt="Taşlı Kolye">
+                <h3>Safir Taşlı Kolye</h3>
+                <p class="fiyat">750 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2MqJ7TF-Z6nysRpSr9iOGF8SLZus6SknbHl6DzeW_A0JFHfKRiYbnmoQzdgy7"
+                    alt="İnci Küpe">
+                <h3>Doğal İnci Küpe</h3>
+                <p class="fiyat">580 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPRvEriAS6TMCM0_dy7Df-76_vOtcjzoyEaYuxhPnRdp-2fnMhrEsrWrTJBxYy"
+                    alt="Çift Bileklik">
+                <h3>Örgü Deri Bileklik</h3>
+                <p class="fiyat">190 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDkesf14ZR5G0YQV_lhwjX587hpLnOY_dmvOqhcXGTNpzyGTvrevmKJNjUXBVO"
+                    alt="Zincir Kolye">
+                <h3>Kalın Zincir Kolye</h3>
+                <p class="fiyat">620 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcT593UDlBUnlGqn1Ux0d7IjOseX2YcI7gH0Ni4jBCmKG9iHBHRAc5tv-yELpgU6fCoJRr8jf5daQVWM6SmC9V3yw6VzXXw5bB6cR4e-1PU_Ms_SjF8"
+                    alt="Tek Taş Yüzük">
+                <h3>Gümüş Tek Taş Yüzük</h3>
+                <p class="fiyat">490 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+            <div class="urun-karti">
+                <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKbqv9siwYpe439jShfGKibyp-y1TPkl3ee2DQTGpPmnyBmpEUgWpuCPouKt0P"
+                    alt="Kolye Seti">
+                <h2>Katmanlı Kolye Seti</h2>
+                <p class="fiyat">380 TL</p>
+                <button class="satin-al">Sepete Ekle</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        Tüm Hakları Saklıdır © 2025
+    </footer>
+
+</body>
+
+</html>

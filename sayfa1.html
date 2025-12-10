@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takı Dünyası - Flexbox Anasayfa</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcefe9;
+            text-align: center;
+        }
+
+
+        header {
+            background-color: #fff;
+            padding: 20px;
+
+        }
+
+        nav {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        nav a {
+
+            color: #555;
+            font-size: 16px;
+
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .banner-resim {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .buton {
+            background-color: #d4af37;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+
+            display: inline-block;
+            margin-top: 20px;
+
+        }
+
+        .buton:hover {
+            background-color: #b89c31;
+        }
+
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1><svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#75FBFD">
+                <path
+                    d="M480-120 80-600l120-240h560l120 240-400 480ZM373.67-633.33h212.66l-70-140h-72.66l-70 140Zm73 369.66v-303h-252l252 303Zm66.66 0 252-303h-252v303Zm147.34-369.66h126l-70-140h-126l70 140Zm-487.34 0h126l70-140h-126l-70 140Z" />
+            </svg> Takı Dünyası</h1>
+        <nav>
+            <a href="sayfa1.html">Anasayfa</a>
+            <a href="sayfa2.html">Ürünler</a>
+            <a href="sayfa3.html">Sipariş</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Tarzını Yansıt</h2>
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80"
+            alt="Takı Kapak" class="banner-resim">
+        <p>En şık kolyeler, küpeler ve yüzükler burada sizi bekliyor. Sadeliğin ve şıklığın adresi.</p>
+        <a href="#" class="buton">Alışverişe Başla</a>
+    </div>
+
+    <footer>
+        Tüm Hakları Saklıdır © 2025 Takı Dünyası
+    </footer>
+
+</body>
+
+</html>
